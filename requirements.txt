@@ -1,4 +1,5 @@
-fastapi
-uvicorn
-pytest
-httpx
+# Runtime dependencies, pinned so every build (CI, Docker) is reproducible.
+fastapi==0.167.0
+uvicorn==0.56.0
+pydantic-settings==2.16.4
+prometheus-client==0.26.0
